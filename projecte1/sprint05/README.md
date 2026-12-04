@@ -1,8 +1,5 @@
 # Sprint 5 · Protegir la infraestructura amb HTTPS
 
-**Implantació d'Aplicacions Web · 2n ASIX**
-**Alumne:** Oscar Bravo Villada
-
 En aquest Sprint he protegit l'accés a l'aplicació web amb HTTPS sobre la mateixa instància EC2 (Ubuntu Server) del Sprint anterior. He creat amb OpenSSL una clau privada i un certificat autofirmat, he configurat Apache perquè els utilitze al port 443, he obert aquest port al Security Group i he fet que les peticions HTTP es redirigisquen cap a HTTPS. La IP elàstica de la instància és `3.223.239.190`.
 
 ---

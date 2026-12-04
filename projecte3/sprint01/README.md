@@ -1,12 +1,6 @@
 # Projecte 3 · Sprint 1 · Implantar Nextcloud
 
-Implantació d'Aplicacions Web · 2n ASIX
-
-Alumne: Oscar Bravo Villada
-
 En aquest Sprint he implantat Nextcloud 35.0.3 sobre la mateixa instància EC2 de PorçonsTech dels projectes anteriors (Ubuntu Server 24.04, Apache, PHP, MariaDB i HTTPS amb certificat autofirmat). No he creat cap servidor nou ni he tocat WordPress, que continua a /var/www/html/wordpress. Nextcloud s'ha instal·lat de manera independent a /var/www/nextcloud i és accessible a https://3.223.239.190/nextcloud.
-
-Les captures estan a la carpeta imatges/ i la configuració d'Apache a conf/.
 
 ---
 

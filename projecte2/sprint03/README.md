@@ -1,10 +1,6 @@
 # Projecte 2 · Sprint 3 · Adaptar WordPress
 
-Oscar Bravo Villada · IAW · PorçonsTech
-
 En aquest sprint he adaptat WordPress tocant codi, però sense modificar el tema original: he creat un tema fill amb un canvi d'estil i un shortcode propi. Recorde que el WordPress no està a /var/www/html sinó a /var/www/html/wordpress, perquè a /var/www/html ja tenia una altra aplicació PHP. Per això totes les rutes porten la subcarpeta. La versió de WordPress és la 7.1.4.
-
-Les captures estan a la carpeta imatges/.
 
 ---
 
@@ -87,7 +83,6 @@ function porconstech_child_styles() {
 }
 
 add_action('wp_enqueue_scripts', 'porconstech_child_styles');
-
 
 function porconstech_missatge() {
     return '<div class="porconstech-destacat">

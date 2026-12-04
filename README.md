@@ -2,8 +2,6 @@
 
 Implantació d'Aplicacions Web · 2n ASIX
 
-Alumne: Oscar Bravo Villada
-
 Pràctiques del projecte PorçonsTech. Cada sprint té la seua carpeta amb un README.md i les captures a imatges/.
 
 ## Projecte 1

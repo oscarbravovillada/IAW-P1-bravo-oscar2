@@ -1,8 +1,5 @@
 # Sprint 4 · Desplegament d'una aplicació web LAMP
 
-**Implantació d'Aplicacions Web · 2n ASIX**
-**Alumne:** Oscar Bravo Villada
-
 En aquest Sprint he desplegat una aplicació web PHP que utilitza una base de dades sobre la mateixa instància EC2 (Ubuntu Server) que ja tenia preparada amb Apache, MySQL i PHP dels Sprints anteriors. L'aplicació és la del repositori [anamollabas/iaw-practica-lamp](https://github.com/anamollabas/iaw-practica-lamp).
 
 ---

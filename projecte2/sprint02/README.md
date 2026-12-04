@@ -1,10 +1,6 @@
 # Projecte 2 · Administració de WordPress amb WP-CLI
 
-**Oscar Bravo Villada · IAW · PorçonsTech**
-
 Aquest projecte l'he fet en una instància d'AWS amb Ubuntu 24.04, Apache, PHP 8.3 i MariaDB. Com que a /var/www/html ja hi havia una altra aplicació PHP (add.php, edit.php, etc.), he instal·lat WordPress en una subcarpeta, /var/www/html/wordpress, i totes les ordres wp les he executades des d'ahí. La versió de WordPress és la 7.1.4 i la de WP-CLI la 2.12.0.
-
-Les captures estan a la carpeta imatges/.
 
 ---
 
